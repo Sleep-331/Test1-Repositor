@@ -1,0 +1,17 @@
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\obj\Debug\net11.0\Zadanie 2 – System analizy postaci RPG.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\obj\Debug\net11.0\Zadanie 2 – System analizy postaci RPG.AssemblyInfoInputs.cache
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\obj\Debug\net11.0\Zadanie 2 – System analizy postaci RPG.AssemblyInfo.cs
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\obj\Debug\net11.0\Zadanie 2 – System analizy postaci RPG.csproj.CoreCompileInputs.cache
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\obj\Debug\net11.0\Zadanie 2 – System analizy postaci RPG.sourcelink.json
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\bin\Debug\net11.0\Zadanie 2 – System analizy postaci RPG.exe
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\bin\Debug\net11.0\Zadanie 2 – System analizy postaci RPG.deps.json
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\bin\Debug\net11.0\Zadanie 2 – System analizy postaci RPG.runtimeconfig.json
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\bin\Debug\net11.0\Zadanie 2 – System analizy postaci RPG.runtimeconfig.dev.json
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\bin\Debug\net11.0\Zadanie 2 – System analizy postaci RPG.dll
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\bin\Debug\net11.0\Zadanie 2 – System analizy postaci RPG.pdb
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\obj\Debug\net11.0\Zadanie 2 – System analizy postaci RPG.dll
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\obj\Debug\net11.0\refint\Zadanie 2 – System analizy postaci RPG.dll
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\obj\Debug\net11.0\Zadanie 2 – System analizy postaci RPG.pdb
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\obj\Debug\net11.0\Zadanie 2 – System analizy postaci RPG.genruntimeconfig.cache
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\obj\Debug\net11.0\ref\Zadanie 2 – System analizy postaci RPG.dll
+C:\Users\Acer\Desktop\gamer\Projekty\test1-Test1-Repositor\Test1-Repositor\Zadanie 2 – System analizy postaci RPG\obj\Debug\net11.0\Zadanie .3262FC40.Up2Date
